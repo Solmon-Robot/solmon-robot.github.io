@@ -16,6 +16,24 @@ A research platform integrating Unity simulation, real-time C++ control, and hap
 
 A custom Cartesian interface for task-space teleoperation, combining backdrivable mechanisms, passive gravity compensation, and bidirectional force feedback.
 
+<div style="position:relative;padding-top:56.25%;margin:20px 0 12px;overflow:hidden;border-radius:12px;">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/tqX_Y8eHAHc"
+    title="Digging in, faster - MIT"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen
+    style="position:absolute;inset:0;width:100%;height:100%;border:0;">
+  </iframe>
+</div>
+
+<p><em>MIT feature: Digging in, faster (August 2026). Video: MIT.</em></p>
+
+<p>
+  <a href="https://www.youtube.com/watch?v=tqX_Y8eHAHc">Watch on YouTube</a>
+</p>
+
 ### Microsurgical Robotics
 
 Leader–follower robotic systems combining custom mechanisms, force sensing, and real-time C++ control for precise manipulation and haptic interaction.
