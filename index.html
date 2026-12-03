@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solmon Jeong | Robotics, Teleoperation &amp; Haptics</title>
+<meta name="description" content="Solmon Jeong, PhD. Robotics systems engineer working on teleoperation, haptics, and real-time control, from microsurgical robots to construction machinery.">
+<meta name="theme-color" content="#172f38"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://solmon-robot.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Solmon Jeong | Robotics, Teleoperation &amp; Haptics">
+<meta property="og:description" content="Teleoperation, haptics, and real-time control. Research, projects, publications, and patents.">
+<meta property="og:url" content="https://solmon-robot.github.io/"><meta property="og:image" content="https://solmon-robot.github.io/excavator-simulator.webp">
+<script src="site.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<aside class="sidebar" data-open="false">
+  <a class="identity" href="#about"><span class="monogram" aria-hidden="true">SJ</span><span><strong>Solmon Jeong</strong><small>PhD · Mechanical Engineering</small></span></a>
+  <p class="sidebar-role">Robotics Systems Engineer<br>Teleoperation &amp; Haptics</p>
+  <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+  <nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="#about" aria-current="true">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="sidebar-bottom"><a class="button" href="cv.html">View CV</a>
+    <div class="social-links"><a href="https://www.linkedin.com/in/solmon-robotics">LinkedIn</a><a href="https://github.com/Solmon-Robot">GitHub</a></div>
+    <p class="location">Cambridge, Massachusetts</p>
+  </div>
+</aside>
+<main id="main">
+  <section class="hero" id="about" aria-labelledby="hero-title">
+    <div class="hero-copy"><p class="eyebrow">Teleoperation · Haptics · Real-time control</p>
+      <h1 id="hero-title">From microsurgery to<br>heavy machinery.</h1>
+      <p class="lead">I’m <strong>Solmon Jeong</strong>, a robotics systems engineer connecting human operation with physical interaction. I design mechanisms, develop controls, and bring hardware and software together into working robotic systems.</p>
+      <p class="lead">Currently a <strong>Visiting Researcher at MIT’s The 77 Lab</strong>, on assignment from <strong>Sumitomo Heavy Industries</strong>.</p>
+      <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="cv.html">View CV</a></div>
+    </div>
+    <div class="hero-gallery">
+      <figure><img src="excavator-simulator.webp" width="1400" height="788" alt="Operator using a multi-screen excavator teleoperation simulator at MIT" fetchpriority="high"><figcaption>Excavator teleoperation and operator training · MIT</figcaption></figure>
+      <figure><img src="microsurgical-system.webp" width="640" height="360" alt="Leader–follower microsurgical robotic system with operator handles and precision instruments"><figcaption>Precision manipulation and haptics · Tokyo Tech</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <p class="eyebrow">Selected work</p><h2 id="projects-title">Systems I’ve built.</h2>
+    <p class="section-intro">A common thread across scales: intuitive human input, reliable real-time control, and physical systems validated through experiments.</p>
+    <article class="project">
+      <div class="project-text"><p class="context">MIT · TELEOPERATION &amp; HAPTICS</p><h3>Excavator teleoperation<br>with force feedback</h3>
+        <p>A robot-in-the-loop platform combining Unity simulation, real-time C++ control, and haptic interfaces to study operation under visual delay and degradation.</p>
+        <p class="contribution"><strong>My contribution</strong>System integration, real-time and embedded interfaces, bilateral force feedback, synchronized logging, and human-in-the-loop evaluation.</p>
+        <p class="contribution"><strong>Research outcome</strong>The IROS 2026 study investigates how force feedback supports efficient operation and interaction-force regulation when visual feedback is uncertain.</p>
+        <div class="tags"><span class="tag">C++ / Python</span><span class="tag">Unity</span><span class="tag">Haptics</span></div>
+        <div class="text-links"><a href="#pub-excavator-force-feedback">IROS 2026 publication</a><a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u">Research video</a></div>
+      </div>
+      <figure><img src="excavator-simulator.webp" width="1400" height="788" loading="lazy" alt="Excavator simulator with physical operator interfaces and multiple displays"><figcaption>A shared experimental platform for control, simulation, haptic interaction, and operator evaluation.</figcaption></figure>
+    </article>
+    <article class="project">
+      <div class="project-text"><p class="context">MIT · HUMAN–MACHINE INTERFACES</p><h3>World-Space<br>Haptic Interface</h3>
+        <p>A custom Cartesian interface that maps operator motion to task-space commands. My work combines backdrivable mechanisms, passive gravity compensation, sensing, and bidirectional force feedback.</p>
+        <p class="contribution"><strong>My contribution</strong>Mechanical design, sensing and actuation integration, embedded communication, and position/force control for contact-rich interaction.</p>
+        <p class="contribution"><strong>Related research</strong>The world-space interface and operator-training platform are described in our 2026 Journal of Computing in Civil Engineering paper and an MIT News feature.</p>
+        <div class="tags"><span class="tag">Mechanism design</span><span class="tag">Task-space control</span><span class="tag">CAN</span></div>
+        <div class="text-links"><a href="#pub-excavator-training">Journal paper</a><a href="https://news.mit.edu/2026/mit-engineers-design-better-controller-operating-construction-diggers-0820">MIT News</a></div>
+      </div>
+      <div><figure><div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/tqX_Y8eHAHc" title="Digging in, faster — MIT" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>MIT feature: “Digging in, faster” (August 2026). An introduction to the world-space interface and training platform. Video: MIT. <a href="https://www.youtube.com/watch?v=tqX_Y8eHAHc">Watch on YouTube</a>.</figcaption></figure>
+        <div class="hardware-detail"><img src="world-space-interface.webp" width="782" height="586" loading="lazy" alt="Red mechanical world-space controller"><p>Physical interface design connects an operator’s motion with excavator task-space control.</p></div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-text"><p class="context">TOKYO TECH · SURGICAL ROBOTICS</p><h3>Microsurgical robotics<br>&amp; haptic interfaces</h3>
+        <p>Leader–follower robotic systems for precise manipulation, combining custom mechanisms, force sensing, real-time C++ control, and ergonomic operator interfaces.</p>
+        <p class="contribution"><strong>My contribution</strong>Leader and follower mechanism design, a combined pinch/power-grip handle, a force-feedback hand rest, sensorized gripping, and end-to-end control integration.</p>
+        <p class="contribution"><strong>Research outcome</strong>User and physician evaluations of precision, ergonomics, force perception, and task performance, documented in four publications and three granted Japanese patents.</p>
+        <div class="tags"><span class="tag">Precision mechanisms</span><span class="tag">Force sensing</span><span class="tag">Real-time C++</span></div>
+        <div class="text-links"><a href="#pub-leader-hand-rest">Hand-rest paper</a><a href="#patent-JP7289578B2">Combined-grip patent</a><a href="https://www.titech.ac.jp/english/news/2020/046311">Tokyo Tech News</a></div>
+      </div>
+      <figure><img src="microsurgical-system.webp" width="640" height="360" loading="lazy" alt="Microsurgical robotic system with leader manipulators and follower instruments"><figcaption>Integrated leader–follower platform for precision manipulation and haptic interaction.</figcaption><img src="surgical-interface.webp" width="640" height="360" loading="lazy" alt="Operator holding a custom combined-grip surgical interface" style="margin-top:20px"></figure>
+    </article>
+    <div class="expertise-strip"><h3>From the lab to full-scale equipment</h3><p>At Sumitomo Heavy Industries, I have also led architecture, commissioning, and field validation of a full-scale excavator teleoperation platform, integrating machine control, operator interfaces, communication, and safety logic.</p></div>
+  </section>
+
+  <section class="section" id="publications" aria-labelledby="publications-title">
+    <p class="eyebrow">Research record</p><div class="section-heading"><h2 id="publications-title">Publications</h2><span class="count">9 journal, conference &amp; workshop papers</span></div>
+    <p class="section-intro">Research in excavator teleoperation, surgical robotics and haptic interfaces, with collaborative work in digital health.</p>
+    <div class="filters" role="group" aria-label="Filter publications by research area">
+      <button type="button" class="filter" data-filter="all" aria-pressed="true">All (9)</button>
+      <button type="button" class="filter" data-filter="excavator" aria-pressed="false">Excavator teleoperation (4)</button>
+      <button type="button" class="filter" data-filter="surgical" aria-pressed="false">Surgical robotics (4)</button>
+      <button type="button" class="filter" data-filter="health" aria-pressed="false">Digital health (1)</button>
+    </div><p class="publication-count" id="publication-count" aria-live="polite">9 publications shown</p>
+    <div class="publication-list"><article class="publication" id="pub-excavator-force-feedback" data-category="excavator">
+          <div class="publication-year">2026</div>
+          <div><h3>Force Feedback for Robust Excavator Teleoperation under Visual Uncertainty</h3><p class="authors"><strong>S. Jeong</strong>, E. B. Beeri, J. Buzzatto, D. Suzuki, D. Usui, S. Tsukahara, and H. I. Krebs</p>
+          <p class="venue"><span class="publication-kind">Conference</span>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</p>
+          <div class="text-links"><a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u">Research video &amp; overview</a></div></div></article>
+<article class="publication" id="pub-excavator-training" data-category="excavator">
+          <div class="publication-year">2026</div>
+          <div><h3>A Comprehensive Training Platform for Excavator Operators: Training with Joint-Space and World-Space Interfaces in Virtual Environments</h3><p class="authors">H. Ishida, M. Alencastre-Miranda, T. Hoshino, A. Martinez Guerra, <strong>S. Jeong</strong>, D. Suzuki, J. Buzzatto, E. Bamani Beeri, D. Usui, S. Tsukahara, and H. I. Krebs</p>
+          <p class="venue"><span class="publication-kind">Journal</span>Journal of Computing in Civil Engineering, 40(6), 04026101, 2026</p>
+          <div class="text-links"><a href="https://doi.org/10.1061/JCCEE5.CPENG-7488">Paper</a></div></div></article>
+<article class="publication" id="pub-soil-models" data-category="excavator">
+          <div class="publication-year">2026</div>
+          <div><h3>Comparing Soil Dynamic Models for the Estimation of Reaction Forces on a Virtual Excavator Bucket</h3><p class="authors">E. Beeri Bamani, <strong>S. Jeong</strong>, T. Smith, and H. I. Krebs</p>
+          <p class="venue"><span class="publication-kind">Workshop</span>IROS 2026, 5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection</p>
+          <div class="text-links"><a href="https://construction-robots.github.io/papers/iros2026_3.pdf">Paper PDF</a><a href="https://construction-robots.github.io/index2026.html">Workshop</a></div></div></article>
+<article class="publication" id="pub-balance-assessment" data-category="health">
+          <div class="publication-year">2026</div>
+          <div><h3>Bridge-Disease Curriculum Transfer Enables Smartphone-Based Balance Assessment in Rare Neurologic Disorders</h3><p class="authors">E. Beeri Bamani, J. Buzzatto, F. Ding, D. Bonilla, N. Stec, A. Hauswirth, <strong>S. Jeong</strong>, T. Hamilton, S. R. Plotkin, and H. I. Krebs</p>
+          <p class="venue"><span class="publication-kind">Journal</span>IEEE Transactions on Neural Systems and Rehabilitation Engineering, 34, 4005–4018, 2026</p>
+          <div class="text-links"><a href="https://doi.org/10.1109/TNSRE.2026.3732658">Paper</a></div></div></article>
+<article class="publication" id="pub-intelligent-aid" data-category="excavator">
+          <div class="publication-year">2025</div>
+          <div><h3>An Intelligent Aid to Augment Performance and Training of Excavator Operators</h3><p class="authors">T. Hoshino, M. Alencastre-Miranda, <strong>S. Jeong</strong>, H. Ishida, S. Tsukahara, D. Usui, and H. I. Krebs</p>
+          <p class="venue"><span class="publication-kind">Workshop</span>ICRA 2025, 4th Workshop on Future of Construction: Safe, Reliable, and Precise Robots in Construction Environments</p>
+          <div class="text-links"><a href="https://construction-robots.github.io/papers/73.pdf">Paper PDF</a></div></div></article>
+<article class="publication" id="pub-leader-hand-rest" data-category="surgical">
+          <div class="publication-year">2022</div>
+          <div><h3>Leader Manipulator with Hand Rest Function for Microsurgery</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
+          <p class="venue"><span class="publication-kind">Journal</span>The International Journal of Medical Robotics and Computer Assisted Surgery, 18(2), e2355, 2022</p>
+          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2355">Paper</a></div></div></article>
+<article class="publication" id="pub-hand-rest-feedback" data-category="surgical">
+          <div class="publication-year">2021</div>
+          <div><h3>Force Feedback on Hand Rest Function in Master Manipulator for Robotic Surgery</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
+          <p class="venue"><span class="publication-kind">Conference</span>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 1815–1820, 2021</p>
+          <div class="text-links"><a href="https://doi.org/10.1109/IROS51168.2021.9636632">Paper</a></div></div></article>
+<article class="publication" id="pub-combined-grip-evaluation" data-category="surgical">
+          <div class="publication-year">2020</div>
+          <div><h3>Evaluation of a Combined Grip of Pinch and Power Grips in Manipulating a Master Manipulator</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
+          <p class="venue"><span class="publication-kind">Conference</span>IEEE International Conference on Robotics and Automation (ICRA), 4448–4454, 2020</p>
+          <div class="text-links"><a href="https://doi.org/10.1109/ICRA40945.2020.9196547">Paper</a></div></div></article>
+<article class="publication" id="pub-combined-grip-handle" data-category="surgical">
+          <div class="publication-year">2020</div>
+          <div><h3>Manipulation of a Master Manipulator with a Combined-Grip-Handle of Pinch and Power Grips</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
+          <p class="venue"><span class="publication-kind">Journal</span>The International Journal of Medical Robotics and Computer Assisted Surgery, 16(2), e2065, 2020</p>
+          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2065">Paper</a></div></div></article></div>
+  </section>
+
+  <section class="section" id="patents" aria-labelledby="patents-title">
+    <p class="eyebrow">Invention &amp; engineering</p><h2 id="patents-title">Patents</h2>
+    <p class="section-intro">Co-inventor on patents and published applications covering robotic surgical interfaces and construction-equipment teleoperation.</p>
+    <div class="patent-summary"><div><strong>1 US + 3 JP</strong>Granted patents</div><div><strong>1 US + 7 JP</strong>Published applications</div></div>
+    <details class="patent-group" open><summary>Granted patents <span>United States &amp; Japan · 4 records</span></summary><article class="patent-item" id="patent-US12768139B2">
+          <div class="patent-meta">US12768139B2 &nbsp; / &nbsp; Granted 2026-10-20</div>
+          <h4>Excavation-reaction-based subsurface condition detection</h4><p>Work machine and teleoperation system for detecting changes in excavation reaction and notifying the operator.</p><p class="counterpart">Counterpart: <a href="#patent-JP2025100038A">JP2025100038A</a></p>
+          </article>
+<article class="patent-item" id="patent-JP7289578B2">
+          <div class="patent-meta">JP7289578B2 &nbsp; / &nbsp; Granted 2023-06-02</div>
+          <h4>Combined pinch-and-power-grip robotic interface</h4><p>A palm-held input mechanism with rotational and sliding fingertip motion for precise teleoperation.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7289578B2/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP7220002B1">
+          <div class="patent-meta">JP7220002B1 &nbsp; / &nbsp; Granted 2023-02-01</div>
+          <h4>Hand rest and motion locking for robotic teleoperation</h4><p>An integrated hand rest and motion lock/unlock architecture for precise manipulation.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7220002B1/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP7141164B1">
+          <div class="patent-meta">JP7141164B1 &nbsp; / &nbsp; Granted 2022-09-13</div>
+          <h4>Multi-axis fingertip robotic interface</h4><p>Fingertip manipulation about intersecting axes within a robotic leader interface.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7141164B1/en">Patent record</a></div></article></details>
+    <details class="patent-group"><summary>Published patent applications <span>United States &amp; Japan · 8 records</span></summary><article class="patent-item" id="patent-US20260062891A1">
+          <div class="patent-meta">US20260062891A1 &nbsp; / &nbsp; Published 2026-03-05</div>
+          <h4>Communication-aware remote operation system</h4><p>Different control of essential operational information and auxiliary feedback according to communication conditions.</p><p class="counterpart">Counterpart: <a href="#patent-JP2026045840A">JP2026045840A</a></p>
+          <div class="text-links"><a href="https://patents.google.com/patent/US20260062891A1/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2026045840A">
+          <div class="patent-meta">JP2026045840A &nbsp; / &nbsp; Published 2026-03-13</div>
+          <h4>Communication-aware control of essential and auxiliary data</h4><p>Priority control of essential and auxiliary information for work-machine teleoperation.</p><p class="counterpart">Counterpart: <a href="#patent-US20260062891A1">US20260062891A1</a></p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2026045840A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025187289A">
+          <div class="patent-meta">JP2025187289A &nbsp; / &nbsp; Published 2025-12-25</div>
+          <h4>Operator-adaptive operability tuning</h4><p>Personalization of machine response through operator evaluation and parameter adjustment.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025187289A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025184530A">
+          <div class="patent-meta">JP2025184530A &nbsp; / &nbsp; Published 2025-12-18</div>
+          <h4>Operator fatigue and attention notifications</h4><p>Operator notifications informed by work-machine state information.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025184530A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025167567A">
+          <div class="patent-meta">JP2025167567A &nbsp; / &nbsp; Published 2025-11-07</div>
+          <h4>Attachment-pose visualization with reduced data transmission</h4><p>Pose-based visualization to reduce data demand and viewing limitations during remote operation.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025167567A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025100038A">
+          <div class="patent-meta">JP2025100038A &nbsp; / &nbsp; Published 2025-07-03</div>
+          <h4>Excavation-reaction-based subsurface condition detection</h4><p>Detection of changes in excavation reaction and operator warning.</p><p class="counterpart">Counterpart: <a href="#patent-US12768139B2">US12768139B2</a></p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025100038A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025093177A">
+          <div class="patent-meta">JP2025093177A &nbsp; / &nbsp; Published 2025-06-23</div>
+          <h4>Adjustable dual-joystick ergonomics</h4><p>A portable work-machine controller with adjustable two-hand geometry.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025093177A/en">Patent record</a></div></article>
+<article class="patent-item" id="patent-JP2025069532A">
+          <div class="patent-meta">JP2025069532A &nbsp; / &nbsp; Published 2025-05-01</div>
+          <h4>Safe control re-engagement for work machines</h4><p>Command reconciliation and gradual reactivation after interruption of teleoperation.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025069532A/en">Patent record</a></div></article></details>
+    <p class="note">U.S. and Japanese counterparts are listed separately. Published applications are distinguished from granted patents. Headings summarize the engineering topics; linked records contain the original titles and specifications.</p>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <p class="eyebrow">Background</p><div class="section-heading"><h2 id="experience-title">Experience &amp; education</h2><a href="cv.html">Full CV</a></div>
+    <div><article class="timeline-item"><div class="timeline-date">Jan 2024 – Present</div>
+      <div><h3>Visiting Researcher</h3><p><strong>Massachusetts Institute of Technology</strong></p><p>The 77 Lab, Department of Mechanical Engineering. On assignment from Sumitomo Heavy Industries.</p>
+      </div></article>
+<article class="timeline-item"><div class="timeline-date">Apr 2022 – Present</div>
+      <div><h3>Researcher</h3><p><strong>Sumitomo Heavy Industries</strong></p><p>AI Robotics Center, Technology Research Center, Yokosuka, Japan.</p>
+      </div></article>
+<article class="timeline-item"><div class="timeline-date">Apr 2017 – Mar 2022</div>
+      <div><h3>Graduate Research in Surgical Robotics</h3><p><strong>Tokyo Institute of Technology</strong></p><p>Master’s and doctoral research in teleoperation, haptic interfaces, and precision robotic manipulation.</p>
+      </div></article></div><h3 class="subsection">Education</h3><div class="education-grid"><div><h4>Ph.D., Mechanical Engineering</h4><p>Tokyo Institute of Technology</p><p>2019 – 2022</p></div><div><h4>M.S., Mechanical Engineering</h4><p>Tokyo Institute of Technology</p><p>2017 – 2019</p></div><div><h4>B.Eng.</h4><p>Nagoya Institute of Technology</p><p>2011 – 2017</p></div></div>
+    <h3 class="subsection">Technical focus</h3><div class="skills">
+  <div><h4>Robotics &amp; control</h4><p>Robot kinematics and dynamics, task-space control, bilateral teleoperation, impedance control, force feedback, system identification.</p></div>
+  <div><h4>Software &amp; real-time systems</h4><p>C/C++, Python, MATLAB/Simulink, C# / Unity, EVL Real-Time Linux, dSPACE, embedded firmware.</p></div>
+  <div><h4>Hardware &amp; communication</h4><p>Mechanical design, CAD, actuators, force/torque sensing, motor controllers, CAN, UDP/TCP, serial communication.</p></div>
+  <div><h4>Integration &amp; validation</h4><p>Digital twins, robot-in-the-loop testing, synchronized telemetry, calibration, operator studies, field evaluation.</p></div>
+</div>
+    <p class="note">Languages: Korean (native), Japanese (bilingual proficiency), English (professional working proficiency).</p>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <p class="eyebrow">Get in touch</p><div class="contact-layout"><div><h2 id="contact-title">Let’s connect.</h2><p>For conversations about teleoperation, haptics, robotics systems engineering, or research collaboration, find me on LinkedIn.</p></div>
+      <div class="contact-actions"><a href="https://www.linkedin.com/in/solmon-robotics" class="button primary">Connect on LinkedIn</a><a class="button" href="cv.html">View CV</a></div></div>
+  </section>
+  <footer><span>© 2026 Solmon Jeong</span><span>Updated December 2026</span></footer>
+</main></body></html>
