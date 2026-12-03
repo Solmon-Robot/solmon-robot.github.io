@@ -13,3 +13,7 @@
   height: auto;
   aspect-ratio: auto;
 }
+.hero-gallery {
+  grid-template-columns: 1fr;
+  max-width: 900px;
+}
