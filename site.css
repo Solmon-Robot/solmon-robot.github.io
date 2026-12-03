@@ -6,14 +6,15 @@
 @media(max-width:760px){html{scroll-padding-top:100px}.sidebar{inset:0 0 auto;width:auto;overflow:visible;padding:14px 20px;display:block;border-right:0;border-bottom:1px solid var(--line)}.identity{display:flex;align-items:center;gap:12px;width:max-content}.monogram{width:40px;height:40px;font-size:1.1rem;margin:0}.identity strong{font:1.3rem var(--serif)}.identity small,.sidebar-role,.sidebar-bottom{display:none}.menu-toggle{display:block;position:absolute;right:20px;top:14px;min-height:42px;padding:5px 13px;border:1px solid var(--line);border-radius:4px;background:#fff;font-size:.9rem;color:var(--ink)}.nav-links{flex-direction:row;flex-wrap:wrap;margin-top:10px;gap:0 10px}.nav-links a{padding:8px 6px;margin:0;font-size:.9rem;border:0}.js .nav-links{display:none}.js .sidebar[data-open=true] .nav-links{display:flex}main{margin-left:0;padding:116px 22px 0}h1{font-size:2.75rem;line-height:1.13}h2{font-size:2.2rem}.eyebrow{font-size:.875rem;letter-spacing:.07em}.lead{font-size:1.04rem}.hero{padding-bottom:40px}.hero-actions{margin:24px 0 30px}.hero-gallery{grid-template-columns:1fr;gap:23px}.hero-gallery img{height:auto;aspect-ratio:16/9}.hero-gallery figure:last-child{display:none}.section{padding:45px 0;scroll-margin-top:90px}.section-heading{display:block}.section-heading .count{display:block;margin-bottom:16px}.project{padding:30px 0}.project h3{font-size:1.45rem}.publication{grid-template-columns:1fr;gap:5px;padding:24px 0;scroll-margin-top:95px}.publication-year{font-size:.875rem}.publication h3{font-size:1.05rem}.publication-kind{font-size:.8rem}.filter{font-size:.875rem}.patent-summary{gap:18px}.patent-summary div{padding-right:18px}.patent-group summary span{display:block;margin-left:0;margin-top:3px}.patent-item{scroll-margin-top:90px}.timeline-item,.cv-page .timeline-item{grid-template-columns:1fr;gap:7px}.skills{grid-template-columns:1fr}.contact-actions{gap:10px}.cv-page{padding:25px 22px 45px}.cv-page h1{font-size:2.6rem}.cv-toolbar{align-items:flex-start;gap:12px}.cv-toolbar .button{font-size:.875rem;padding:9px 12px}footer{display:block}footer span{display:block;margin-bottom:5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{@page{size:A4;margin:16mm}body{font-size:10.5pt;color:#111;line-height:1.45}.sidebar,.skip-link,.cv-toolbar,.hero-actions,.filters,.contact-actions,iframe,.hardware-detail{display:none!important}main,.cv-page{margin:0;max-width:none;padding:0}h1,.cv-page h1{font-size:28pt}h2,.cv-page h2{font-size:17pt;margin-top:22px;break-after:avoid}h3,h4{break-after:avoid}a{color:#111;text-decoration:none}.section{padding:20px 0}.publication{padding:11px 0;grid-template-columns:45px 1fr;break-inside:avoid}.publication p,.publication h3,.publication .text-links,.patent-item p,.timeline-item p,.timeline-item ul,.cv-page .publication h3{font-size:10pt}.publication-kind{font-size:8pt}.timeline-item{grid-template-columns:115px 1fr;break-inside:avoid}.patent-item{break-inside:avoid}.hero-gallery img{height:120px}.hero-gallery{grid-template-columns:1fr 1fr}.hero-gallery figure:last-child{display:block}.hero{padding-bottom:20px}.project{grid-template-columns:1fr;break-inside:avoid}.project figure{display:none}.skills{grid-template-columns:1fr 1fr}.text-links{font-size:9pt}.cv-page .text-links{margin-top:4px}footer{font-size:9pt;padding:15px 0}.note{font-size:9pt}}
-/* Show the full MIT team photo at its original proportions. */
-.hero-gallery figure:first-child img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-}
-.hero-gallery {
-  grid-template-columns: 1fr;
-  max-width: 900px;
+@media screen {
+  .hero-gallery { grid-template-columns: 1fr; max-width: 790px; }
+  .hero-gallery figure:only-child { display: block; }
+  .hero-gallery figure:first-child img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 15 / 8;
+    object-fit: cover;
+    object-position: center 20%;
+  }
 }
