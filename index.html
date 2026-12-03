@@ -16,7 +16,7 @@
   <p class="sidebar-role">Robotics Systems Engineer<br>Teleoperation &amp; Haptics</p>
   <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">Menu</button>
   <nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="#about" aria-current="true">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-  <div class="sidebar-bottom"><a class="button" href="cv.html">View CV</a>
+  <div class="sidebar-bottom"><a class="button" href="SolmonJeongCV.pdf">View CV</a>
     <div class="social-links"><a href="https://www.linkedin.com/in/solmon-robotics">LinkedIn</a><a href="https://github.com/Solmon-Robot">GitHub</a></div>
     <p class="location">Cambridge, Massachusetts</p>
   </div>
@@ -28,7 +28,7 @@
       <p class="lead">I’m <strong>Solmon Jeong</strong>, a robotics systems engineer working on teleoperation, haptics, and real-time control. I design the mechanisms people hold, develop the controls that translate their movements into machine motion, and bring the hardware and software together so operators can feel how a tool interacts with its surroundings.</p>
       <p class="lead">My doctoral work at <strong>Tokyo Tech</strong> focused on a problem in robotic microsurgery: how can a surgeon rest their hand and still make the fine movements needed to guide an instrument? I designed a hand controller that combines both functions. Today, as a <strong>Visiting Researcher at MIT’s The 77 Lab</strong>, on assignment from <strong>Sumitomo Heavy Industries</strong>, I work at the scale of an excavator. Using a simulator, I study how feeling resistance through the controls helps operators judge a dig when the camera view is delayed or lacks detail.</p>
       <p class="lead">I approach hardware and software integration through the lens of human–robot interaction. How a mechanism moves, what its sensors can measure, and how quickly its controller responds all shape what a person can feel and do through a robot. I want to build on that foundation to develop robots that can learn from the way people handle physical tasks and adapt their assistance as conditions change.</p>
-      <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="cv.html">View CV</a></div>
+      <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="SolmonJeongCV.pdf">View CV</a></div>
     </div>
     <div class="hero-gallery">
       <figure><img src="77 Lab 260410_03.jpg" width="1800" height="1200" alt="Operator using a multi-screen excavator teleoperation simulator at MIT" fetchpriority="high"><figcaption>A hands-on look at our excavator simulator and haptic controls at MIT’s The 77 Lab.</figcaption></figure>      
@@ -38,11 +38,26 @@
   <section class="section" id="projects" aria-labelledby="projects-title">
     <p class="eyebrow">Selected work</p><h2 id="projects-title">Systems I’ve built.</h2>
     <p class="section-intro">A common thread across scales: intuitive human input, reliable real-time control, and physical systems validated through experiments.</p>
+    <!-- Copy the article below outside the template to publish a new project. -->
+    <template id="project-template">
+      <article class="project">
+        <div class="project-text">
+          <p class="context">Institution · Research area</p>
+          <h3>Project title</h3>
+          <p>Describe the problem and your approach.</p>
+          <p class="contribution"><strong>My contribution</strong>Describe your individual contribution.</p>
+          <p class="contribution"><strong>Research &amp; results</strong>Describe the evaluation and findings.</p>
+          <div class="tags"><span class="tag">Technology</span></div>
+          <div class="text-links"><a href="PROJECT_URL">Paper or demo</a></div>
+        </div>
+        <figure><img src="PROJECT_IMAGE" loading="lazy" alt="Describe the setup"><figcaption>Image caption</figcaption></figure>
+      </article>
+    </template>
     <article class="project">
       <div class="project-text"><p class="context">MIT · TELEOPERATION &amp; HAPTICS</p><h3>Excavator teleoperation<br>with force feedback</h3>
         <p>A robot-in-the-loop platform combining Unity simulation, real-time C++ control, and haptic interfaces to study operation under visual delay and degradation.</p>
         <p class="contribution"><strong>My contribution</strong>System integration, real-time and embedded interfaces, bilateral force feedback, synchronized logging, and human-in-the-loop evaluation.</p>
-        <p class="contribution"><strong>Research outcome</strong>The IROS 2026 study investigates how force feedback supports efficient operation and interaction-force regulation when visual feedback is uncertain.</p>
+        <p class="contribution"><strong>Research &amp; results</strong>The IROS 2026 study investigates how force feedback supports efficient operation and interaction-force regulation when visual feedback is uncertain.</p>
         <div class="tags"><span class="tag">C++ / Python</span><span class="tag">Unity</span><span class="tag">Haptics</span></div>
         <div class="text-links"><a href="#pub-excavator-force-feedback">IROS 2026 publication</a><a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u">Research video</a></div>
       </div>
@@ -52,7 +67,7 @@
       <div class="project-text"><p class="context">MIT · HUMAN–MACHINE INTERFACES</p><h3>World-Space<br>Haptic Interface</h3>
         <p>A custom Cartesian interface that maps operator motion to task-space commands. My work combines backdrivable mechanisms, passive gravity compensation, sensing, and bidirectional force feedback.</p>
         <p class="contribution"><strong>My contribution</strong>Mechanical design, sensing and actuation integration, embedded communication, and position/force control for contact-rich interaction.</p>
-        <p class="contribution"><strong>Related research</strong>The world-space interface and operator-training platform are described in our 2026 Journal of Computing in Civil Engineering paper and an MIT News feature.</p>
+        <p class="contribution"><strong>Research &amp; results</strong>The world-space interface and operator-training platform are described in our 2026 Journal of Computing in Civil Engineering paper and an MIT News feature.</p>
         <div class="tags"><span class="tag">Mechanism design</span><span class="tag">Task-space control</span><span class="tag">CAN</span></div>
         <div class="text-links"><a href="#pub-excavator-training">Journal paper</a><a href="https://news.mit.edu/2026/mit-engineers-design-better-controller-operating-construction-diggers-0820">MIT News</a></div>
       </div>
@@ -64,7 +79,7 @@
       <div class="project-text"><p class="context">TOKYO TECH · SURGICAL ROBOTICS</p><h3>Microsurgical robotics<br>&amp; haptic interfaces</h3>
         <p>Leader–follower robotic systems for precise manipulation, combining custom mechanisms, force sensing, real-time C++ control, and ergonomic operator interfaces.</p>
         <p class="contribution"><strong>My contribution</strong>Leader and follower mechanism design, a combined pinch/power-grip handle, a force-feedback hand rest, sensorized gripping, and end-to-end control integration.</p>
-        <p class="contribution"><strong>Research outcome</strong>User and physician evaluations of precision, ergonomics, force perception, and task performance, documented in four publications and three granted Japanese patents.</p>
+        <p class="contribution"><strong>Research &amp; results</strong>User and physician evaluations of precision, ergonomics, force perception, and task performance, documented in four publications and three granted Japanese patents.</p>
         <div class="tags"><span class="tag">Precision mechanisms</span><span class="tag">Force sensing</span><span class="tag">Real-time C++</span></div>
         <div class="text-links"><a href="#pub-leader-hand-rest">Hand-rest paper</a><a href="#patent-JP7289578B2">Combined-grip patent</a><a href="https://www.titech.ac.jp/english/news/2020/046311">Tokyo Tech News</a></div>
       </div>
@@ -185,7 +200,7 @@
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
-    <p class="eyebrow">Background</p><div class="section-heading"><h2 id="experience-title">Experience &amp; education</h2><a href="cv.html">Full CV</a></div>
+    <p class="eyebrow">Background</p><div class="section-heading"><h2 id="experience-title">Experience &amp; education</h2><a href="SolmonJeongCV.pdf">Full CV</a></div>
     <div><article class="timeline-item"><div class="timeline-date">Jan 2024 – Present</div>
       <div><h3>Visiting Researcher</h3><p><strong>Massachusetts Institute of Technology</strong></p><p>The 77 Lab, Department of Mechanical Engineering. On assignment from Sumitomo Heavy Industries.</p>
       </div></article>
@@ -206,7 +221,7 @@
 
   <section class="section" id="contact" aria-labelledby="contact-title">
     <p class="eyebrow">Get in touch</p><div class="contact-layout"><div><h2 id="contact-title">Let’s connect.</h2><p>For conversations about teleoperation, haptics, robotics systems engineering, or research collaboration, find me on LinkedIn.</p></div>
-      <div class="contact-actions"><a href="https://www.linkedin.com/in/solmon-robotics" class="button primary">Connect on LinkedIn</a><a class="button" href="cv.html">View CV</a></div></div>
+      <div class="contact-actions"><a href="https://www.linkedin.com/in/solmon-robotics" class="button primary">Connect on LinkedIn</a><a class="button" href="SolmonJeongCV.pdf">View CV</a></div></div>
   </section>
   <footer><span>© 2026 Solmon Jeong</span><span>Updated December 2026</span></footer>
 </main></body></html>
