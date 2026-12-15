@@ -1,1 +1,87 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Force feedback for excavator teleoperation | Solmon Jeong</title><style>*{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:clamp(20px,5vw,64px);font:1.06rem/1.65 system-ui;color:#263c42}a{color:#316760}h1,h2{font:500 2.1rem/1.13 Georgia,serif}h1{font-size:clamp(2.6rem,5vw,4rem);margin:.35em 0}header,section{padding:2rem 0;border-bottom:1px solid #d3dfdd}header p{max-width:68ch}section{display:grid;grid-template-columns:2fr 3fr;gap:2rem}h2,figure{margin:0}img,iframe{width:100%;display:block;border:0;border-radius:6px}iframe{aspect-ratio:16/9}img{max-height:560px;object-fit:contain}figcaption{font-size:.9rem;margin-top:.5rem}footer{padding:2rem 0}@media(max-width:720px){section{grid-template-columns:1fr}}</style></head><body><nav><a href="index.html#projects">← Solmon Jeong · Projects</a></nav><main><header>MIT · The 77 Lab<h1>Force feedback for excavator teleoperation</h1><p>When a camera view falls behind, the bucket can meet resistance before the operator sees contact. In our simulator study, four trained operators completed a rock-moving task faster with force feedback and applied less force on average. I integrated the hardware and real-time controls used to test that effect.</p></header><section><div><h2>Digging with an uncertain view</h2><p>Four trained operators used the simulator to dig and dump rock. Each worked under eight combinations of force feedback (on or off), added video delay (0 or 300 ms), and resolution (2560 × 1600 or 256 × 160).</p><p>I integrated the real-time controls, force feedback, and synchronized logging so we could relate what operators did at the controls to what happened at the bucket.</p></div><figure><a href="mit-dig-task.webp"><img src="mit-dig-task.webp" alt="Rock dig-and-dump task. Jeong et al., IROS 2026, Fig. 5." loading="lazy"></a><figcaption>Rock dig-and-dump task. Jeong et al., IROS 2026, Fig. 5.</figcaption></figure></section><section><div><h2>What changed with feedback</h2><p>With force feedback, operators finished sooner, moved the bucket along shorter paths, and needed fewer dump cycles. Average contact force fell while peak force showed little change. These findings describe the four operators in this simulator study.</p><p><a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u">Research video and study overview</a> · <a href="index.html#pub-excavator-force-feedback">Publication record</a></p></div><figure><a href="mit-dig-results.webp"><img src="mit-dig-results.webp" alt="Efficiency, productivity, and force across eight conditions. Red bars indicate force feedback. Jeong et al., IROS 2026, Fig. 6." loading="lazy"></a><figcaption>Efficiency, productivity, and force across eight conditions. Red bars indicate force feedback. Jeong et al., IROS 2026, Fig. 6.</figcaption></figure></section></main><footer><a href="mit-world-space.html">Explore the world-space interface →</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Force feedback for excavator teleoperation | Solmon Jeong</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1180px;padding:clamp(20px,5vw,64px);color:#334b51;font:1.04rem/1.65 system-ui,sans-serif}
+a,.label{color:#23665e}a{text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+nav,footer,.links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:.93rem}
+header,section{padding:clamp(28px,4vw,50px) 0;border-bottom:1px solid #ceded9}
+h1,h2,h3{color:#162f37;font:500 clamp(2rem,3.3vw,2.6rem)/1.12 Georgia,serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.25rem,6vw,4.65rem);margin:.35em 0;letter-spacing:-.035em}
+h3{font-size:1.55rem}p{margin:.8em 0 0}
+.label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .8rem}
+.split{display:grid;grid-template-columns:2fr 3fr;gap:clamp(20px,4vw,48px);align-items:center}
+figure{margin:0;min-width:0}img,video{display:block;width:100%;height:auto}
+video{aspect-ratio:16/9;background:#122428;object-fit:contain;border-radius:9px}
+figcaption,small{display:block;font-size:.89rem;color:#51666a;margin-top:.65rem}
+.study,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:1.6rem}
+.study div{border-left:3px solid #87aea3;padding-left:1rem}
+strong{color:#183b3b}
+.links{justify-content:flex-start;margin-top:1.35rem}
+.links a{border:1px solid #346961;border-radius:5px;padding:.65em 1em;text-decoration:none;font-weight:600}
+.links a:first-child,.links a:hover{background:#316760;color:white}
+.cards article{padding:1.35rem;background:#eff5f2;border-radius:8px;border-top:3px solid #39766b}
+.cards p{font-size:1rem}footer{padding-top:2rem}
+@media(max-width:820px){.split,.study,.cards{grid-template-columns:1fr}.links a{text-align:center;flex:1 0 100%}h1{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<nav><a href="index.html#mit-excavator">← Solmon Jeong · Projects</a><a href="#resources">Paper &amp; downloads ↓</a></nav>
+<main>
+<header>
+<p class="label">MIT · The 77 Lab &nbsp; / &nbsp; IROS 2026</p>
+<h1>Force feedback for excavator teleoperation</h1>
+<div class="split">
+<div>
+<p>When the camera feed lags, the bucket can hit rock before the operator sees it. Can resistance at the joysticks help the operator feel that contact and adjust the dig?</p>
+<p>We tested this in an excavator simulator. With force feedback, four trained operators moved rock faster while applying less force on average.</p>
+</div>
+<figure>
+<video controls muted playsinline preload="metadata" width="1280" height="720" src="ForceFeedbackOperation.mp4" aria-label="Excavator simulator demonstration"></video>
+<figcaption>Simulator demonstration · 22 seconds · <a href="ForceFeedbackOperation.mp4">Open video</a></figcaption>
+</figure>
+</div>
+</header>
+<section class="split">
+<div>
+<p class="label">System design</p>
+<h2>From bucket to joystick</h2>
+<p>Joystick movements drive the simulated excavator. When the bucket meets resistance, the simulator maps the contact forces back to the joystick axes. This separate feedback path let us delay or degrade the camera view independently.</p>
+<p>I integrated the joystick hardware, real-time controls and force feedback, and synchronized the data logs so we could compare operator inputs with bucket motion and contact forces.</p>
+</div>
+<figure><a href="ForceFeedbackSystem.png"><img src="ForceFeedbackSystem.png" width="3355" height="1376" alt="Video passes through a delay buffer and resolution selector. A separate force signal returns directly to the operator’s controls."></a>
+<figcaption>The blue arrow traces the force signal back to the operator. <a href="ForceFeedbackSystem.png">Enlarge diagram</a></figcaption></figure>
+</section>
+<section id="resources">
+<p class="label">Simulator study · 96 trials</p>
+<h2>Digging with an uncertain view</h2>
+<p>Four trained operators dug and dumped rock in eight combinations of the settings below. Each operator repeated every combination three times, letting us compare the same person’s performance with and without force feedback at each video setting.</p>
+<div class="study">
+<div><strong>Joystick force feedback</strong><br>Off or on</div>
+<div><strong>Added video delay</strong><br>0 or 300 ms</div>
+<div><strong>Video resolution</strong><br>2560 × 1600 or 256 × 160</div>
+</div>
+<div class="links">
+<a href="https://doi.org/10.1109/IROS61738.2026.11776228">View IROS paper ↗</a>
+<a href="Presentation_Force%20Feedback%20for%20Robust%20Excavator%20Teleoperation%20under%20Visual%20Uncertainty.pdf" download="Jeong-IROS-2026-slides.pdf">Download slides (PDF) ↓</a>
+<a href="Poster_Force%20Feedback%20for%20Robust%20Excavator%20Teleoperation%20under%20Visual%20Uncertainty.pdf" download="Jeong-IROS-2026-poster.pdf">Download poster (PDF) ↓</a>
+</div>
+</section>
+<section>
+<p class="label">Results</p>
+<h2>What changed with force feedback?</h2>
+<p>The benefits persisted even when the video was delayed or reduced in resolution.</p>
+<div class="cards">
+<article><h3>Higher productivity</h3><p>Operators needed fewer dump cycles to complete the task, and the failure rate fell.</p></article>
+<article><h3>Greater efficiency</h3><p>Operators finished sooner and moved the bucket along a shorter path.</p></article>
+<article><h3>Better force modulation</h3><p>Average contact force fell while peak force stayed about the same.</p></article>
+</div>
+<small>These findings cover four operators in a simulator with fixed video delays. Field performance and variable network delays remain to be tested.</small>
+</section>
+</main>
+<footer><a href="index.html#mit-excavator">← All projects</a><a href="mit-world-space.html">Next · World-space controller →</a></footer>
+</body></html>
