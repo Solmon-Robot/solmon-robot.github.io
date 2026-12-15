@@ -30,15 +30,15 @@ strong{color:#183b3b}
 </style>
 </head>
 <body>
-<nav><a href="index.html#mit-excavator">← Solmon Jeong · Projects</a><a href="#resources">Paper &amp; downloads ↓</a></nav>
+<nav><a href="index.html#mit-excavator">← Solmon Jeong · Projects</a><a href="#architecture">System architecture ↓</a></nav>
 <main>
 <header>
 <p class="label">MIT · The 77 Lab &nbsp; / &nbsp; IROS 2026</p>
 <h1>Force feedback for excavator teleoperation</h1>
 <div class="split">
 <div>
-<p>When the camera feed lags, the bucket can hit rock before the operator sees it. Can resistance at the joysticks help the operator feel that contact and adjust the dig?</p>
-<p>We tested this in an excavator simulator. With force feedback, four trained operators moved rock faster while applying less force on average.</p>
+<p>Imagine the bucket catches on a rock. With a delayed camera feed, the operator may keep pulling for another 300 milliseconds before the collision appears on screen.</p>
+<p><strong>Should the joystick have to wait for the next video frame?</strong> I helped build a simulator that could return resistance to the operator’s hands while the image was still in the video buffer. We tested whether that earlier cue changed how people dug.</p>
 </div>
 <figure>
 <video controls muted playsinline preload="metadata" width="1280" height="720" src="ForceFeedbackOperation.mp4" aria-label="Excavator simulator demonstration"></video>
@@ -46,17 +46,25 @@ strong{color:#183b3b}
 </figure>
 </div>
 </header>
-<section class="split">
+<section id="architecture">
+<p class="label">System architecture</p>
+<h2>Why separate force feedback from video?</h2>
+<div class="split" style="margin-top:1.5rem">
 <div>
-<p class="label">System design</p>
-<h2>From bucket to joystick</h2>
-<p>Joystick movements drive the simulated excavator. When the bucket meets resistance, the simulator maps the contact forces back to the joystick axes. This separate feedback path let us delay or degrade the camera view independently.</p>
-<p>I integrated the joystick hardware, real-time controls and force feedback, and synchronized the data logs so we could compare operator inputs with bucket motion and contact forces.</p>
+<p>In a remote excavator, a single connection can carry camera images, motion commands and contact forces. Video takes up most of the bandwidth. Encoding, buffering and decoding each frame can add delay before the operator sees contact.</p>
+<p>Joystick commands and forces fit into a few numbers. If the controller waits for each image, even these small updates inherit the video delay. Giving them their own update cycle lets the operator feel resistance and correct a movement while the picture catches up.</p>
 </div>
 <figure><a href="ForceFeedbackSystem.png"><img src="ForceFeedbackSystem.png" width="3355" height="1376" alt="Video passes through a delay buffer and resolution selector. A separate force signal returns directly to the operator’s controls."></a>
 <figcaption>The blue arrow traces the force signal back to the operator. <a href="ForceFeedbackSystem.png">Enlarge diagram</a></figcaption></figure>
+</div>
+<div class="study">
+<div><strong>30 Hz · Visual feedback</strong><br>Unity rendered the scene. We buffered frames to add delay and adjusted resolution separately.</div>
+<div><strong>300 Hz · Bilateral control</strong><br>A real-time C++ controller processed motion commands and mapped bucket contact forces to the joystick axes.</div>
+<div><strong>600 Hz · Joystick hardware</strong><br>An embedded controller drove the motors in both joysticks to render resistance at the handles.</div>
+</div>
+<p>I integrated the joysticks and real-time controller with Unity through shared memory on a Linux workstation. The control loop ran ten times per video frame on average, independently of when that frame reached the display.</p>
 </section>
-<section id="resources">
+<section>
 <p class="label">Simulator study · 96 trials</p>
 <h2>Digging with an uncertain view</h2>
 <p>Four trained operators dug and dumped rock in eight combinations of the settings below. Each operator repeated every combination three times, letting us compare the same person’s performance with and without force feedback at each video setting.</p>
@@ -65,22 +73,33 @@ strong{color:#183b3b}
 <div><strong>Added video delay</strong><br>0 or 300 ms</div>
 <div><strong>Video resolution</strong><br>2560 × 1600 or 256 × 160</div>
 </div>
+</section>
+<section>
+<p class="label">Results</p>
+<h2>What changed with force feedback?</h2>
+<p>Adding 300 ms of video delay increased task time and bucket travel more consistently than reducing image resolution. The clearest example came with <strong>high-resolution video delayed by 300 ms</strong>. With the same delayed view, turning on force feedback yielded the following changes relative to operating without it.</p>
+<div class="cards">
+<article><h3>Higher productivity</h3><p><strong>56.0% lower failure rate</strong></p><p>Operators also needed 15.8% fewer dump cycles.</p></article>
+<article><h3>Greater efficiency</h3><p><strong>20.3% less time</strong></p><p>The bucket tip traveled 18.7% less distance to complete the task.</p></article>
+<article><h3>Better force modulation</h3><p><strong>21.5% lower mean force</strong></p><p>Operators reduced average contact force without a significant increase in peak force.</p></article>
+</div>
+<small>Relative changes in group means for one visual condition (IROS paper, Table III). Effects varied across conditions. With delayed, low-resolution video, the reduction in task time was only 1.6% and was not statistically significant.</small>
+</section>
+<section>
+<p class="label">Design implications</p>
+<h2>Keep the control loop responsive when video slows</h2>
+<p>Higher resolution can make a rock easier to see, but it cannot tell the operator that the bucket has already hit it. For a remote machine, I would prioritize timely delivery of commands and contact forces alongside video quality, so a delayed frame need not delay a correction.</p>
+<p>We tested the value of that contact cue by adding delay only to the video. The simulator kept the control path fixed. A field test would need to measure how much of the benefit survives when commands and forces also encounter network delay, jitter or packet loss.</p>
+</section>
+<section id="resources">
+<p class="label">IROS 2026</p>
+<h2>Paper &amp; downloads</h2>
+<p>Force Feedback for Robust Excavator Teleoperation under Visual Uncertainty</p>
 <div class="links">
 <a href="https://doi.org/10.1109/IROS61738.2026.11776228">View IROS paper ↗</a>
 <a href="Presentation_Force%20Feedback%20for%20Robust%20Excavator%20Teleoperation%20under%20Visual%20Uncertainty.pdf" download="Jeong-IROS-2026-slides.pdf">Download slides (PDF) ↓</a>
 <a href="Poster_Force%20Feedback%20for%20Robust%20Excavator%20Teleoperation%20under%20Visual%20Uncertainty.pdf" download="Jeong-IROS-2026-poster.pdf">Download poster (PDF) ↓</a>
 </div>
-</section>
-<section>
-<p class="label">Results</p>
-<h2>What changed with force feedback?</h2>
-<p>The benefits persisted even when the video was delayed or reduced in resolution.</p>
-<div class="cards">
-<article><h3>Higher productivity</h3><p>Operators needed fewer dump cycles to complete the task, and the failure rate fell.</p></article>
-<article><h3>Greater efficiency</h3><p>Operators finished sooner and moved the bucket along a shorter path.</p></article>
-<article><h3>Better force modulation</h3><p>Average contact force fell while peak force stayed about the same.</p></article>
-</div>
-<small>These findings cover four operators in a simulator with fixed video delays. Field performance and variable network delays remain to be tested.</small>
 </section>
 </main>
 <footer><a href="index.html#mit-excavator">← All projects</a><a href="mit-world-space.html">Next · World-space controller →</a></footer>
