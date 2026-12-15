@@ -9,34 +9,35 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Solmon Jeong | Robotics, Teleoperation &amp; Haptics">
 <meta property="og:description" content="Teleoperation, haptics, and real-time control. Research, projects, publications, and patents.">
 <meta property="og:url" content="https://solmon-robot.github.io/"><meta property="og:image" content="https://solmon-robot.github.io/excavator-simulator.webp">
-<script src="site.js" defer></script></head>
+<script src="site.js" defer></script><link rel="stylesheet" href="portfolio.css?v=1"></head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <aside class="sidebar" data-open="false">
   <a class="identity" href="#about"><span class="monogram" aria-hidden="true">SJ</span><span><strong>Solmon Jeong</strong><small>PhD · Mechanical Engineering</small></span></a>
   <p class="sidebar-role">Robotics Systems Engineer<br>Teleoperation &amp; Haptics</p>
   <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">Menu</button>
-  <nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="#about" aria-current="true">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-  <div class="sidebar-bottom"><a class="button" href="SolmonJeongCV.pdf">View CV</a>
-    <div class="social-links"><a href="https://www.linkedin.com/in/solmon-robotics">LinkedIn</a><a href="https://github.com/Solmon-Robot">GitHub</a></div>
+  <nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="#about" aria-current="true">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <div class="sidebar-bottom"><a class="button" href="SolmonJeongCV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a>
+    <div class="social-links"><a href="https://www.linkedin.com/in/solmon-robotics" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/Solmon-Robot" target="_blank" rel="noopener noreferrer">GitHub</a></div>
     <p class="location">Cambridge, Massachusetts</p>
   </div>
 </aside>
 <main id="main">
   <section class="hero" id="about" aria-labelledby="hero-title">
-    <div class="hero-copy"><p class="eyebrow">Teleoperation · Haptics · Real-time control</p>
-      <h1 id="hero-title">From microsurgery to<br>heavy machinery.</h1>
-      <p class="lead">I’m <strong>Solmon Jeong</strong>, a robotics systems engineer. I design the mechanisms people hold and the real-time controls that turn hand motion into machine motion and bring contact forces back to the operator.</p>
-      <p class="lead">At <strong>Tokyo Tech</strong>, I developed a hand controller that supports a surgeon’s hand while the fingertips guide a microsurgical instrument. Now, as a <strong>Visiting Researcher at MIT’s The 77 Lab</strong> on assignment from Sumitomo Heavy Industries, I study what an excavator operator can feel through a joystick when the camera view falls behind.</p>
-      <p class="lead">I want to use what robots can sense about human movement and physical contact to build machines that learn when and how to assist.</p>
-      <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="SolmonJeongCV.pdf">View CV</a></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Human–robot interaction</p>
+      <h1 id="hero-title">Can you feel what a robot touches?</h1>
+      <p class="lead">I’m Solmon Jeong, a robotics systems engineer. I design hand controllers and write the real-time software that connects them to robots. When a tool meets resistance, the operator feels it through the controls.</p>
+      <p>At Tokyo Tech, I built a controller that steadies a surgeon’s hand while the fingertips guide an instrument. At MIT’s The 77 Lab, I study how an excavator operator can feel the bucket hit rock before seeing it on screen.</p>
+      <p>I want to build robots that learn from the way people move and the forces they apply, so they can offer help when it’s useful and leave the operator in control.</p>
+      <div class="hero-actions"><a class="button primary" href="#projects">Explore projects ↓</a><a class="button" href="SolmonJeongCV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a></div>
     </div>
     <div class="hero-gallery">
-      <figure><img src="77 Lab 260410_03.jpg" width="1800" height="1200" alt="Operator using a multi-screen excavator teleoperation simulator at MIT" fetchpriority="high"><figcaption>The excavator simulator and haptic controls at MIT’s The 77 Lab.</figcaption></figure>      
+      <figure><img src="77 Lab 260410_03.jpg" width="1800" height="1200" alt="Operator using a multi-screen excavator teleoperation simulator at MIT" fetchpriority="high"><figcaption>I’m a visiting researcher at MIT’s The 77 Lab, on assignment from Sumitomo Heavy Industries.</figcaption></figure>      
     </div>
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-title">
-    <h2 id="projects-title">Research &amp; Engineering Projects</h2>
+    <h2 id="projects-title">Selected projects</h2>
     <nav class="project-jumps" aria-label="Jump to projects by field"><a href="#mit-excavator">Excavator research</a><a href="#industrial-teleoperation">Industrial teleoperation</a><a href="#doctoral-research">Microsurgical robotics</a></nav>
     <!-- Copy the article below outside the template to publish a new project. -->
     <template id="project-template">
@@ -44,25 +45,27 @@
         <div class="project-text">
           <p class="context">Institution · Research area</p>
           <h3>Project title</h3>
-          <p>Describe the problem and your approach.</p>
-          <p class="contribution"><strong>My contribution</strong>Describe your individual contribution.</p>
-          <p class="contribution"><strong>Research &amp; results</strong>Describe the evaluation and findings.</p>
-          <div class="tags"><span class="tag">Technology</span></div>
-          <div class="text-links"><a href="PROJECT_URL">Explore the project →</a></div>
+          <p class="question">What did you set out to learn?</p><p>Describe your contribution and the result.</p><div class="text-links"><a href="PROJECT_URL">View project →</a></div>
         </div>
         <figure><img src="PROJECT_IMAGE" loading="lazy" alt="Describe the concept diagram"><figcaption>Image caption</figcaption></figure>
       </article>
     </template>
-    <article class="project" id="mit-excavator"><div class="project-text"><p class="context">MIT · Teleoperation &amp; haptics</p><h3>Force feedback for excavator teleoperation</h3><p>The bucket hits rock. On screen, it’s still moving. <strong>What if you could feel the impact before you see it?</strong></p><p>We delayed our simulator’s high-resolution video by 300 ms. With force feedback at the joysticks, operators needed <strong>20% less time</strong> to complete the digging task.</p><div class="text-links"><a href="mit-force-feedback.html">See how the joysticks stay ahead of the video →</a></div></div><figure><a href="mit-force-feedback.html"><img src="ForceFeedbackOperation.png" width="3025" height="2184" style="height:auto" loading="lazy" decoding="async" alt="An operator uses two force-feedback joysticks in the multi-screen excavator simulator at MIT."></a><figcaption>Excavator simulator with force-feedback joysticks · MIT</figcaption></figure></article>
+    <article class="project" id="mit-excavator">
+  <div class="project-text">
+    <p class="context">MIT · Teleoperation</p>
+    <h3>Force feedback for excavator teleoperation</h3>
+    <p class="question">Can you feel the bucket hit rock before you see it?</p>
+    <p>We separated joystick feedback from the video feed in our simulator. With high-resolution video delayed by 300 ms, four trained operators took <strong>20% less time</strong> on average to complete the task with force feedback.</p>
+    <div class="text-links"><a href="mit-force-feedback.html" aria-label="View project: Force feedback for excavator teleoperation">View project →</a></div>
+  </div><figure><a href="mit-force-feedback.html"><img src="ForceFeedbackOperation.png" width="3025" height="2184" style="height:auto" loading="lazy" decoding="async" alt="An operator uses two force-feedback joysticks in the multi-screen excavator simulator at MIT."></a><figcaption>Excavator simulator with force-feedback joysticks · MIT</figcaption></figure></article>
     <article class="project" id="mit-world-space">
-      <div class="project-text">
-        <p class="context">MIT · Human–machine interfaces</p>
-        <h3>A world-space controller for excavator operation</h3>
-        <p>You already know how to scoop a handful of sand. <strong>Could that same gesture move an excavator?</strong></p>
-        <p>We put a miniature excavator arm in the operator’s hand. In our simulator, first-time users came close to the cycle times novices reached after seven days of joystick training.</p>
-        <div class="text-links"><a href="mit-world-space.html">Watch a hand movement become a dig →</a></div>
-      </div>
-      <figure>
+  <div class="project-text">
+    <p class="context">MIT · Operator training</p>
+    <h3>A world-space controller for excavator operation</h3>
+    <p class="question">Could the gesture you use to scoop sand move an excavator?</p>
+    <p>I helped build a miniature excavator arm that operators move by hand. On their first try, beginners came close to the cycle times novices reached after seven days of joystick training in the simulator.</p>
+    <div class="text-links"><a href="mit-world-space.html" aria-label="View project: A world-space controller for excavator operation">View project →</a></div>
+  </div><figure>
         <a href="mit-world-space.html" style="display:block;position:relative;overflow:hidden;border-radius:7px">
           <img src="WS_Conexpo_photo1.jpeg" alt="A young visitor guiding the red Link-Belt controller at the excavator simulator." loading="lazy" width="4032" height="3024" style="display:block;height:auto;transform:scale(1.12);transform-origin:100% 50%">
           <span aria-hidden="true" style="position:absolute;inset:0;background:url('WS_Conexpo_photo1.jpeg') right center/112% auto no-repeat;filter:blur(12px);mask-image:radial-gradient(ellipse 11% 12% at 39% 49%,black 66%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 11% 12% at 39% 49%,black 66%,transparent 100%)"></span>
@@ -70,7 +73,14 @@
         <figcaption>Trying the world-space controller · CONEXPO 2026, Las Vegas</figcaption>
       </figure>
     </article>
-    <article class="project" id="industrial-teleoperation"><div class="project-text"><p class="context">Sumitomo Heavy Industries · Industrial R&amp;D</p><h3>Short- and long-range excavator teleoperation</h3><p>I worked on short- and long-range excavator systems in parallel. Three published applications name me as a co-inventor and illustrate how we approached fitting controls to the operator, reconciling commands when remote operation begins, and managing information as link conditions change.</p><div class="text-links"><a href="industrial-teleoperation.html">Explore the published designs →</a></div></div><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" role="img" aria-label="Short-distance teleoperation over a radio link and long-distance teleoperation over a wide area network (WAN). Both systems control a full-scale tracked excavator." style="width:100%;height:auto;display:block">
+    <article class="project" id="industrial-teleoperation">
+  <div class="project-text">
+    <p class="context">Sumitomo Heavy Industries · Industrial R&amp;D</p>
+    <h3>Short- and long-range excavator teleoperation</h3>
+    <p class="question">What changes when the operator leaves the cab?</p>
+    <p>I worked on short- and long-range systems in parallel. Three published patent applications name me as a co-inventor and show how we approached controller fit, the transition to remote control and communication as network conditions change.</p>
+    <div class="text-links"><a href="industrial-teleoperation.html" aria-label="View project: Short- and long-range excavator teleoperation">View project →</a></div>
+  </div><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" role="img" aria-label="Short-distance teleoperation over a radio link and long-distance teleoperation over a wide area network (WAN). Both systems control a full-scale tracked excavator." style="width:100%;height:auto;display:block">
 <rect width="720" height="416" rx="13" fill="#edf3ef"/>
 <g stroke="#224a48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#c5dace">
 <path d="M20 204H323" stroke="#c0d2c9" stroke-width="2"/>
@@ -142,14 +152,28 @@
 <text x="517" y="370" style="font:600 22px system-ui">Full-scale excavator</text></g>
 </g></svg>
 <figcaption>Concept illustration of the two operating configurations.</figcaption></figure></article>
-    <article class="project" id="doctoral-research"><div class="project-text"><p class="context">Tokyo Tech · Doctoral research</p><h3>A steadier hand for robotic microsurgery</h3><p>How can a surgeon rest the hand and still guide an instrument with the fingertips? I designed a combined-grip controller with a force-feedback hand rest and a semi-decoupled instrument arm. The integrated system is shown handling a <strong>0.1 mm artificial vessel</strong>.</p><div class="text-links"><a href="doctoral-research.html">Explore the mechanisms and demonstration →</a></div></div><figure><a href="doctoral-research.html"><img src="phd-system.webp" width="720" height="720" style="height:auto;display:block" loading="lazy" alt="The leader and follower robots exchange motion and force signals while a microscope feeds the operator’s display. Close-ups show the hand controller and instrument."></a><figcaption>Integrated microsurgery system · Leader, follower and visual feedback</figcaption></figure></article>
-    <article class="project" id="masters-microsurgery"><div class="project-text"><p class="context">Tokyo Tech · Master’s research</p><h3>A haptic robot for microsurgical suturing</h3><p>I studied how two forceps pass a curved needle between them, then redesigned a two-arm haptic robot around that movement. In bench tests, the system joined the ends of a <strong>1 mm silicone tube</strong> and sutured 1–2 mm porcine veins.</p><div class="text-links"><a href="masters-research.html">Watch the suturing sequence →</a></div></div><figure><a href="masters-research.html"><img src="microsurgical-system.webp" width="640" height="360" style="height:auto;display:block" loading="lazy" alt="Two hand controllers, a magnified view of the work area and the two instrument arms on a test bench."></a><figcaption>Bimanual suturing setup · Hand controllers and instrument arms</figcaption></figure></article>
+    <article class="project" id="doctoral-research">
+  <div class="project-text">
+    <p class="context">Tokyo Tech · Doctoral research</p>
+    <h3>A steadier hand for robotic microsurgery</h3>
+    <p class="question">How can surgeons steady their hands while guiding a needle?</p>
+    <p>I designed a controller that supports the hand while the fingertips guide the instrument. In a bench demonstration, the integrated system handles a <strong>0.1 mm artificial vessel</strong>.</p>
+    <div class="text-links"><a href="doctoral-research.html" aria-label="View project: A steadier hand for robotic microsurgery">View project →</a></div>
+  </div><figure><a href="doctoral-research.html"><img src="phd-system.webp" width="720" height="720" style="height:auto;display:block" loading="lazy" alt="The leader and follower robots exchange motion and force signals while a microscope feeds the operator’s display. Close-ups show the hand controller and instrument."></a><figcaption>Integrated microsurgery system · Leader, follower and visual feedback</figcaption></figure></article>
+    <article class="project" id="masters-microsurgery">
+  <div class="project-text">
+    <p class="context">Tokyo Tech · Master’s research</p>
+    <h3>A haptic robot for microsurgical suturing</h3>
+    <p class="question">How do two robotic instruments pass a curved needle between them?</p>
+    <p>I studied how surgeons make that handoff and redesigned a two-arm haptic robot around it. In bench tests, the robot joined the ends of a <strong>1 mm silicone tube</strong> and sutured 1–2 mm porcine veins.</p>
+    <div class="text-links"><a href="masters-research.html" aria-label="View project: A haptic robot for microsurgical suturing">View project →</a></div>
+  </div><figure><a href="masters-research.html"><img src="microsurgical-system.webp" width="640" height="360" style="height:auto;display:block" loading="lazy" alt="Two hand controllers, a magnified view of the work area and the two instrument arms on a test bench."></a><figcaption>Bimanual suturing setup · Hand controllers and instrument arms</figcaption></figure></article>
     
   </section>
 
   <section class="section" id="publications" aria-labelledby="publications-title">
-    <p class="eyebrow">Research record</p><div class="section-heading"><h2 id="publications-title">Publications</h2><span class="count">9 journal, conference &amp; workshop papers</span></div>
-    <p class="section-intro">Research in excavator teleoperation, surgical robotics and haptic interfaces, with collaborative work in digital health.</p>
+    <div class="section-heading"><h2 id="publications-title">Publications</h2></div>
+    <p class="section-intro">Browse my journal articles, conference papers and workshop papers by field.</p>
     <div class="filters" role="group" aria-label="Filter publications by research area">
       <button type="button" class="filter" data-filter="all" aria-pressed="true">All (9)</button>
       <button type="button" class="filter" data-filter="excavator" aria-pressed="false">Excavator teleoperation (4)</button>
@@ -160,52 +184,52 @@
           <div class="publication-year">2026</div>
           <div><h3>Force Feedback for Robust Excavator Teleoperation under Visual Uncertainty</h3><p class="authors"><strong>S. Jeong</strong>, E. B. Beeri, J. Buzzatto, D. Suzuki, D. Usui, S. Tsukahara, and H. I. Krebs</p>
           <p class="venue"><span class="publication-kind">Conference</span>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</p>
-          <div class="text-links"><a href="https://doi.org/10.1109/IROS61738.2026.11776228">IEEE paper ↗</a> <a href="mit-force-feedback.html#resources">Slides &amp; poster</a> <a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u">Research video &amp; overview</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1109/IROS61738.2026.11776228" target="_blank" rel="noopener noreferrer">Read paper</a> <a href="mit-force-feedback.html#resources">Slides &amp; poster</a> <a href="https://www.linkedin.com/posts/solmon-robotics_mit-iros2026-robotics-activity-7473036633395589121-Ah1u" target="_blank" rel="noopener noreferrer">Watch research video</a></div></div></article>
 <article class="publication" id="pub-excavator-training" data-category="excavator">
           <div class="publication-year">2026</div>
           <div><h3>A Comprehensive Training Platform for Excavator Operators: Training with Joint-Space and World-Space Interfaces in Virtual Environments</h3><p class="authors">H. Ishida, M. Alencastre-Miranda, T. Hoshino, A. Martinez Guerra, <strong>S. Jeong</strong>, D. Suzuki, J. Buzzatto, E. Bamani Beeri, D. Usui, S. Tsukahara, and H. I. Krebs</p>
           <p class="venue"><span class="publication-kind">Journal</span>Journal of Computing in Civil Engineering, 40(6), 04026101, 2026</p>
-          <div class="text-links"><a href="https://doi.org/10.1061/JCCEE5.CPENG-7488">Paper</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1061/JCCEE5.CPENG-7488" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article>
 <article class="publication" id="pub-soil-models" data-category="excavator">
           <div class="publication-year">2026</div>
           <div><h3>Comparing Soil Dynamic Models for the Estimation of Reaction Forces on a Virtual Excavator Bucket</h3><p class="authors">E. Beeri Bamani, <strong>S. Jeong</strong>, T. Smith, and H. I. Krebs</p>
           <p class="venue"><span class="publication-kind">Workshop</span>IROS 2026, 5th Workshop on Future of Construction: Collaborative Robots for Fabrication, Manufacturing, and Inspection</p>
-          <div class="text-links"><a href="https://construction-robots.github.io/papers/iros2026_3.pdf">Paper PDF</a><a href="https://construction-robots.github.io/index2026.html">Workshop</a></div></div></article>
+          <div class="text-links"><a href="https://construction-robots.github.io/papers/iros2026_3.pdf" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a><a href="https://construction-robots.github.io/index2026.html" target="_blank" rel="noopener noreferrer">Workshop</a></div></div></article>
 <article class="publication" id="pub-balance-assessment" data-category="health">
           <div class="publication-year">2026</div>
           <div><h3>Bridge-Disease Curriculum Transfer Enables Smartphone-Based Balance Assessment in Rare Neurologic Disorders</h3><p class="authors">E. Beeri Bamani, J. Buzzatto, F. Ding, D. Bonilla, N. Stec, A. Hauswirth, <strong>S. Jeong</strong>, T. Hamilton, S. R. Plotkin, and H. I. Krebs</p>
           <p class="venue"><span class="publication-kind">Journal</span>IEEE Transactions on Neural Systems and Rehabilitation Engineering, 34, 4005–4018, 2026</p>
-          <div class="text-links"><a href="https://doi.org/10.1109/TNSRE.2026.3732658">Paper</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1109/TNSRE.2026.3732658" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article>
 <article class="publication" id="pub-intelligent-aid" data-category="excavator">
           <div class="publication-year">2025</div>
           <div><h3>An Intelligent Aid to Augment Performance and Training of Excavator Operators</h3><p class="authors">T. Hoshino, M. Alencastre-Miranda, <strong>S. Jeong</strong>, H. Ishida, S. Tsukahara, D. Usui, and H. I. Krebs</p>
           <p class="venue"><span class="publication-kind">Workshop</span>ICRA 2025, 4th Workshop on Future of Construction: Safe, Reliable, and Precise Robots in Construction Environments</p>
-          <div class="text-links"><a href="https://construction-robots.github.io/papers/73.pdf">Paper PDF</a></div></div></article>
+          <div class="text-links"><a href="https://construction-robots.github.io/papers/73.pdf" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a></div></div></article>
 <article class="publication" id="pub-leader-hand-rest" data-category="surgical">
           <div class="publication-year">2022</div>
           <div><h3>Leader Manipulator with Hand Rest Function for Microsurgery</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
           <p class="venue"><span class="publication-kind">Journal</span>The International Journal of Medical Robotics and Computer Assisted Surgery, 18(2), e2355, 2022</p>
-          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2355">Paper</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2355" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article>
 <article class="publication" id="pub-hand-rest-feedback" data-category="surgical">
           <div class="publication-year">2021</div>
           <div><h3>Force Feedback on Hand Rest Function in Master Manipulator for Robotic Surgery</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
           <p class="venue"><span class="publication-kind">Conference</span>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 1815–1820, 2021</p>
-          <div class="text-links"><a href="https://doi.org/10.1109/IROS51168.2021.9636632">Paper</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1109/IROS51168.2021.9636632" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article>
 <article class="publication" id="pub-combined-grip-evaluation" data-category="surgical">
           <div class="publication-year">2020</div>
           <div><h3>Evaluation of a Combined Grip of Pinch and Power Grips in Manipulating a Master Manipulator</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
           <p class="venue"><span class="publication-kind">Conference</span>IEEE International Conference on Robotics and Automation (ICRA), 4448–4454, 2020</p>
-          <div class="text-links"><a href="https://doi.org/10.1109/ICRA40945.2020.9196547">Paper</a></div></div></article>
+          <div class="text-links"><a href="https://doi.org/10.1109/ICRA40945.2020.9196547" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article>
 <article class="publication" id="pub-combined-grip-handle" data-category="surgical">
           <div class="publication-year">2020</div>
           <div><h3>Manipulation of a Master Manipulator with a Combined-Grip-Handle of Pinch and Power Grips</h3><p class="authors"><strong>S. Jeong</strong> and K. Tadano</p>
           <p class="venue"><span class="publication-kind">Journal</span>The International Journal of Medical Robotics and Computer Assisted Surgery, 16(2), e2065, 2020</p>
-          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2065">Paper</a></div></div></article></div>
+          <div class="text-links"><a href="https://doi.org/10.1002/rcs.2065" target="_blank" rel="noopener noreferrer">Read paper</a></div></div></article></div>
   </section>
 
   <section class="section" id="patents" aria-labelledby="patents-title">
-    <p class="eyebrow">Invention &amp; engineering</p><h2 id="patents-title">Patents</h2>
-    <p class="section-intro">Co-inventor on patents and published applications covering robotic surgical interfaces and construction-equipment teleoperation.</p>
+    <h2 id="patents-title">Patents</h2>
+    <p class="section-intro">I’m a co-inventor on patents and published applications for surgical controllers and remote operation of construction equipment.</p>
     <div class="patent-summary"><div><strong>1 US + 3 JP</strong>Granted patents</div><div><strong>1 US + 7 JP</strong>Published applications</div></div>
     <details class="patent-group" open><summary>Granted patents <span>United States &amp; Japan · 4 records</span></summary><article class="patent-item" id="patent-US12768139B2">
           <div class="patent-meta">US12768139B2 &nbsp; / &nbsp; Granted 2026-10-20</div>
@@ -214,73 +238,80 @@
 <article class="patent-item" id="patent-JP7289578B2">
           <div class="patent-meta">JP7289578B2 &nbsp; / &nbsp; Granted 2023-06-02</div>
           <h4>Combined pinch-and-power-grip robotic interface</h4><p>A palm-held input mechanism with rotational and sliding fingertip motion for precise teleoperation.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP7289578B2/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7289578B2/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP7220002B1">
           <div class="patent-meta">JP7220002B1 &nbsp; / &nbsp; Granted 2023-02-01</div>
           <h4>Hand rest and motion locking for robotic teleoperation</h4><p>An integrated hand rest and motion lock/unlock architecture for precise manipulation.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP7220002B1/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7220002B1/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP7141164B1">
           <div class="patent-meta">JP7141164B1 &nbsp; / &nbsp; Granted 2022-09-13</div>
           <h4>Multi-axis fingertip robotic interface</h4><p>Fingertip manipulation about intersecting axes within a robotic leader interface.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP7141164B1/en">Patent record</a></div></article></details>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP7141164B1/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article></details>
     <details class="patent-group"><summary>Published patent applications <span>United States &amp; Japan · 8 records</span></summary><article class="patent-item" id="patent-US20260062891A1">
           <div class="patent-meta">US20260062891A1 &nbsp; / &nbsp; Published 2026-03-05</div>
           <h4>Communication-aware remote operation system</h4><p>Different control of essential operational information and auxiliary feedback according to communication conditions.</p><p class="counterpart">Counterpart: <a href="#patent-JP2026045840A">JP2026045840A</a></p>
-          <div class="text-links"><a href="https://patents.google.com/patent/US20260062891A1/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/US20260062891A1/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2026045840A">
           <div class="patent-meta">JP2026045840A &nbsp; / &nbsp; Published 2026-03-13</div>
           <h4>Communication-aware control of essential and auxiliary data</h4><p>Priority control of essential and auxiliary information for work-machine teleoperation.</p><p class="counterpart">Counterpart: <a href="#patent-US20260062891A1">US20260062891A1</a></p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2026045840A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2026045840A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025187289A">
           <div class="patent-meta">JP2025187289A &nbsp; / &nbsp; Published 2025-12-25</div>
           <h4>Operator-adaptive operability tuning</h4><p>Personalization of machine response through operator evaluation and parameter adjustment.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025187289A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025187289A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025184530A">
           <div class="patent-meta">JP2025184530A &nbsp; / &nbsp; Published 2025-12-18</div>
           <h4>Operator fatigue and attention notifications</h4><p>Operator notifications informed by work-machine state information.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025184530A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025184530A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025167567A">
           <div class="patent-meta">JP2025167567A &nbsp; / &nbsp; Published 2025-11-07</div>
           <h4>Attachment-pose visualization with reduced data transmission</h4><p>Pose-based visualization to reduce data demand and viewing limitations during remote operation.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025167567A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025167567A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025100038A">
           <div class="patent-meta">JP2025100038A &nbsp; / &nbsp; Published 2025-07-03</div>
           <h4>Excavation-reaction-based subsurface condition detection</h4><p>Detection of changes in excavation reaction and operator warning.</p><p class="counterpart">Counterpart: <a href="#patent-US12768139B2">US12768139B2</a></p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025100038A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025100038A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025093177A">
           <div class="patent-meta">JP2025093177A &nbsp; / &nbsp; Published 2025-06-23</div>
           <h4>Adjustable dual-joystick ergonomics</h4><p>A portable work-machine controller with adjustable two-hand geometry.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025093177A/en">Patent record</a></div></article>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025093177A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article>
 <article class="patent-item" id="patent-JP2025069532A">
           <div class="patent-meta">JP2025069532A &nbsp; / &nbsp; Published 2025-05-01</div>
           <h4>Safe control re-engagement for work machines</h4><p>Command reconciliation and gradual reactivation after interruption of teleoperation.</p>
-          <div class="text-links"><a href="https://patents.google.com/patent/JP2025069532A/en">Patent record</a></div></article></details>
-    <p class="note">U.S. and Japanese counterparts are listed separately. Published applications are distinguished from granted patents. Headings summarize the engineering topics; linked records contain the original titles and specifications.</p>
+          <div class="text-links"><a href="https://patents.google.com/patent/JP2025069532A/en" target="_blank" rel="noopener noreferrer">View patent record</a></div></article></details>
+    <p class="note">U.S. and Japanese counterparts are listed separately. Published applications are distinguished from granted patents. Follow each link for the original title and specifications.</p>
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
-    <p class="eyebrow">Background</p><div class="section-heading"><h2 id="experience-title">Experience &amp; education</h2><a href="SolmonJeongCV.pdf">Full CV</a></div>
+    <div class="section-heading"><h2 id="experience-title">Experience</h2><a href="SolmonJeongCV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a></div>
     <div><article class="timeline-item"><div class="timeline-date">Jan 2024 – Present</div>
-      <div><h3>Visiting Researcher</h3><p><strong>Massachusetts Institute of Technology</strong></p><p>The 77 Lab, Department of Mechanical Engineering. On assignment from Sumitomo Heavy Industries.</p>
+      <div><h3>Visiting Researcher</h3><p><strong>Massachusetts Institute of Technology</strong></p><p>At The 77 Lab, I integrate haptic controls with an excavator simulator to study operator training and remote operation. I’m on assignment from Sumitomo Heavy Industries.</p>
       </div></article>
 <article class="timeline-item"><div class="timeline-date">Apr 2022 – Present</div>
-      <div><h3>Researcher</h3><p><strong>Sumitomo Heavy Industries</strong></p><p>AI Robotics Center, Technology Research Center, Yokosuka, Japan.</p>
+      <div><h3>Researcher</h3><p><strong>Sumitomo Heavy Industries</strong></p><p>I worked on short- and long-range excavator teleoperation at the AI Robotics Center in Yokosuka, Japan, before my assignment to MIT.</p>
       </div></article>
 <article class="timeline-item"><div class="timeline-date">Apr 2017 – Mar 2022</div>
-      <div><h3>Graduate Research in Surgical Robotics</h3><p><strong>Tokyo Institute of Technology</strong></p><p>Master’s and doctoral research in teleoperation, haptic interfaces, and precision robotic manipulation.</p>
-      </div></article></div><h3 class="subsection">Education</h3><div class="education-grid"><div><h4>Ph.D., Mechanical Engineering</h4><p>Tokyo Institute of Technology</p><p>2019 – 2022</p></div><div><h4>M.S., Mechanical Engineering</h4><p>Tokyo Institute of Technology</p><p>2017 – 2019</p></div><div><h4>B.Eng.</h4><p>Nagoya Institute of Technology</p><p>2011 – 2017</p></div></div>
+      <div><h3>Graduate researcher in surgical robotics</h3><p><strong>Tokyo Institute of Technology</strong></p><p>I developed hand controllers and robotic instruments for microsurgical suturing and studied how force feedback can support precise hand movements.</p>
+      </div></article></div></section>
+  <section class="section" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div class="degrees">
+      <article><span>2019 – 2022</span><div><h3>PhD in Mechanical Engineering</h3><p>Tokyo Institute of Technology</p><a href="doctoral-research.html">View doctoral project →</a></div></article>
+      <article><span>2017 – 2019</span><div><h3>MS in Mechanical Engineering</h3><p>Tokyo Institute of Technology</p><a href="masters-research.html">View master’s project →</a></div></article>
+      <article><span>2011 – 2017</span><div><h3>Bachelor of Engineering</h3><p>Nagoya Institute of Technology</p></div></article>
+    </div>
     <h3 class="subsection">Technical focus</h3><div class="skills">
   <div><h4>Robotics &amp; control</h4><p>Robot kinematics and dynamics, task-space control, bilateral teleoperation, impedance control, force feedback, system identification.</p></div>
   <div><h4>Software &amp; real-time systems</h4><p>C/C++, Python, MATLAB/Simulink, C# / Unity, EVL Real-Time Linux, dSPACE, embedded firmware.</p></div>
   <div><h4>Hardware &amp; communication</h4><p>Mechanical design, CAD, actuators, force/torque sensing, motor controllers, CAN, UDP/TCP, serial communication.</p></div>
   <div><h4>Integration &amp; validation</h4><p>Digital twins, robot-in-the-loop testing, synchronized telemetry, calibration, operator studies, field evaluation.</p></div>
 </div>
-    <p class="note">Languages: Korean (native), Japanese (bilingual proficiency), English (professional working proficiency).</p>
+    <p class="note">I work in Korean (native), Japanese (bilingual) and English (professional proficiency).</p>
   </section>
 
   <section class="section" id="contact" aria-labelledby="contact-title">
-    <p class="eyebrow">Get in touch</p><div class="contact-layout"><div><h2 id="contact-title">Let’s connect.</h2><p>For conversations about teleoperation, haptics, robotics systems engineering, or research collaboration, find me on LinkedIn.</p></div>
-      <div class="contact-actions"><a href="https://www.linkedin.com/in/solmon-robotics" class="button primary">Connect on LinkedIn</a><a class="button" href="SolmonJeongCV.pdf">View CV</a></div></div>
+    <div class="contact-layout"><div><h2 id="contact-title">Let’s talk robotics</h2><p>If you’re building a robot that people operate by hand, I’d love to hear what the operator needs to feel and where the controls fall short.</p></div>
+      <div class="contact-actions"><a href="https://www.linkedin.com/in/solmon-robotics" class="button primary" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="button" href="SolmonJeongCV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a></div></div>
   </section>
   <footer><span>© 2026 Solmon Jeong</span><span>Updated December 2026</span></footer>
 </main></body></html>
